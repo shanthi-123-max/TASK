@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import {
   Box, Typography, Button, CircularProgress,
-  Alert, Snackbar, Chip, Tabs, Tab, Skeleton, Card, CardContent
+  Alert, Snackbar, Tabs, Tab, Skeleton, Card, CardContent
 } from '@mui/material';
 import { Refresh, AutoAwesome } from '@mui/icons-material';
 import Navbar from '../components/Navbar';

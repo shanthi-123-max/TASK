@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import {
   Box, Card, CardContent, TextField, Button, Avatar,
   IconButton, Tooltip, Typography, CircularProgress,
-  Chip, Collapse
+  Chip
 } from '@mui/material';
 import { PhotoCamera, Close, Send } from '@mui/icons-material';
 import { useAuth } from '../context/AuthContext';
